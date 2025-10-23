@@ -1,0 +1,16 @@
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+
+# Ignore BI tool files and backups
+*.pbix~
+*.tmp
+*.bak
+
+# Ignore datasets or large files
+datasets/*.csv
+datasets/*.xlsx
